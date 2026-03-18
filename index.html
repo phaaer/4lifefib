@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FIB</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="imagens/logo.webp"/>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+<img src="imagens/logo.webp">
+<span>FIB</span>
+</div>
+
+<nav>
+<a href="#sobre">SOBRE</a>
+<a href="#uniformes">UNIFORMES</a>
+<a href="#viatura">VIATURAS</a>
+<a href="#carreira">CARREIRA</a>
+<a href="#mapa">MAPA</a>
+</nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+<img src="imagens/FIB_logo.png" class="hero-logo">
+
+<h1>Federal Investigation Bureau</h1>
+<h2>FIB</h2>
+
+</section>
+
+
+<!-- SOBRE -->
+
+<section id="sobre">
+
+<h2>Sobre</h2>
+
+<p class="sobre-texto">
+O FIB é o departamento responsável pelo policiamento e pela aplicação da lei na cidade de Los Santos, no estado de San Andreas.
+
+<br><br>
+
+Com um efetivo treinado para lidar com diferentes tipos de ocorrências, o departamento realiza patrulhamento constante nas ruas.
+
+<br><br>
+
+Além do patrulhamento ostensivo, o departamento também conta com unidades especializadas responsáveis por investigações criminais.
+</p>
+
+<div class="frase">
+"To Protect and Serve"
+</div>
+
+</section>
+
+
+<!-- UNIFORMES -->
+
+<section id="uniformes">
+
+<h2>Uniformes</h2>
+
+<div class="uniforme-container">
+
+<img src="imagens/dave.png" class="img-large">
+
+<div class="uniforme-texto">
+<h3>Uniforme Padrão</h3>
+<p>Uniforme oficial utilizado pelos Police Officers da FIB.</p>
+</div>
+
+</div>
+
+
+<div class="uniforme-container-reverse">
+
+<img src="imagens/dave.png" class="img-large">
+
+<div class="uniforme-texto">
+<h3>Uniforme Especial</h3>
+<p>Uniforme alternativo para operações especiais da FIB.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- VIATURAS -->
+
+<section id="viatura">
+
+<h2>Viaturas</h2>
+
+<div class="carousel">
+
+<button class="carousel-control prev" onclick="mudarSlide(-1)">❮</button>
+
+<div class="carousel-inner" id="carouselInner">
+
+<div class="carousel-item">
+<img src="imagens/STX.png">
+<p class="legenda">Viatura STX - Patrulhamento de alta velocidade</p>
+</div>
+
+<div class="carousel-item">
+<img src="imagens/viatura 2.png">
+<p class="legenda">Unidade tática utilizada em perseguições</p>
+</div>
+
+<div class="carousel-item">
+<img src="imagens/mary 1.png">
+<p class="legenda">Viatura de apoio operacional</p>
+</div>
+
+<div class="carousel-item">
+<img src="imagens/mary 2.png">
+<p class="legenda">Unidade de patrulhamento urbano</p>
+</div>
+
+</div>
+
+<button class="carousel-control next" onclick="mudarSlide(1)">❯</button>
+
+</div>
+
+</section>
+
+
+<!-- CAREER -->
+
+<section id="carreira">
+
+<h2>CARREIRA</h2>
+
+<div class="grid">
+
+
+<div class="card" onclick="abrirModal('officer')">
+
+<div class="card-img">
+<img src="imagens/dave.png">
+</div>
+
+<h3>POLICE OFFICER</h3>
+<p>Veja aqui o que esperamos de você como oficial.</p>
+
+</div>
+
+
+<div class="card" onclick="abrirModal('cadet')">
+
+<div class="card-img">
+<img src="imagens/cadet.png">
+</div>
+
+<h3>POLICE CADET</h3>
+<p>Local para aprendizado de cadetes.</p>
+
+</div>
+
+
+<div class="card" onclick="abrirModalFTU()">
+
+<div class="card-img">
+<img src="imagens/Pollice Officer.png">
+</div>
+
+<h3>Field Training Unit</h3>
+<p>Unidade especializada em treinamento de novos oficiais.</p>
+
+</div>
+
+
+<div class="card" onclick="abrirModal('mary')">
+
+<div class="card-img">
+<img src="imagens/Pollice Officer.png">
+</div>
+
+<h3>MARY UNIT</h3>
+<p>Unidade especializada em combate ao crime com motocicletas.</p>
+
+</div>
+
+
+<div class="card" onclick="abrirModal('cid')">
+
+<div class="card-img">
+<img src="imagens/Pollice Officer.png">
+</div>
+
+<h3>Criminal Investigation Division</h3>
+<p>Conheça nossa unidade investigativa.</p>
+
+</div>
+
+
+<div class="card" onclick="window.open('https://docs.google.com/document/d/1JxNdtblWTnHiCV8L8wJ4kPew9md1iYGhI3hO9XbFOXk/edit','_blank')">
+
+<div class="card-img">
+<img src="imagens/Pollice Officer.png">
+</div>
+
+<h3>PROCEDIMENTOS</h3>
+<p>Clique aqui para acessar o SOP.</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- MAPA -->
+
+<section id="mapa">
+
+<iframe src="https://4lifeFIB.netlify.app/" loading="lazy"></iframe>
+
+</section>
+
+
+<!-- MODAL NORMAL -->
+
+<div id="modal" class="modal">
+
+<div class="modal-content">
+
+<span class="fechar" onclick="fecharModal()">✖</span>
+
+<div id="modal-body"></div>
+
+</div>
+
+</div>
+
+
+<!-- MODAL FTU -->
+
+<div id="modalFTU" class="modal">
+
+<div class="modal-content ftu-modal">
+
+<span class="fechar" onclick="fecharModalFTU()">✖</span>
+
+<iframe src="ftu/ftu.html"></iframe>
+
+</div>
+
+</div>
+
+<script src="app.js" defer></script>
+
+</body>
+</html>
